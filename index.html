@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Pulse - Transaction Visualization</title>
+    <meta name="description" content="Beautiful visualization of network transactions with electric impulses">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Network Pulse</h1>
+            <p class="subtitle">Real-time transaction flow visualization</p>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="networkCanvas"></canvas>
+            <div id="scribbleText" class="scribble-text">scribble</div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Active Nodes</span>
+                <span class="stat-value" id="nodeCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Transactions</span>
+                <span class="stat-value" id="txCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Network Activity</span>
+                <span class="stat-value" id="activity">Low</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
